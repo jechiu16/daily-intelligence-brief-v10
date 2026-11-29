@@ -1,16 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "entries": [
-    {
-      "date": "2026-09-11",
-      "type": "sustained_attack",
-      "source_id": "DA_004",
-      "regime": "風險偏好增長",
-      "claim": "外資在賣，指數在漲，約束力被另一隻手接住了。",
-      "narrative": "外資在賣，指數在漲，約束力被另一隻手接住了。",
-      "data_reference": "TW_foreign_net -383.34、TWSE +0.16%"
-    },
     {
       "date": "2026-09-11",
       "type": "sustained_attack",
@@ -733,11 +724,19 @@
       "regime": "政策過渡",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 43d29baf-de6d-49fd-9c2d-67b125adc00c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-11-29",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "政策過渡",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4499aa1c-3b17-4bb7-944f-6c4bef8b6f41)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-11-28",
+    "computed_at": "2026-11-29",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -765,7 +764,7 @@
       },
       "tgri": {
         "accuracy": 0.046,
-        "n": 216
+        "n": 217
       },
       "tgri_trend": {
         "accuracy": 0.241,
@@ -773,7 +772,7 @@
       },
       "adiz_intrusions": {
         "accuracy": 0.0,
-        "n": 85
+        "n": 86
       },
       "brent": {
         "accuracy": 0.318,
@@ -821,7 +820,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 198
+        "n": 200
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
