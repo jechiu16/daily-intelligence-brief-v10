@@ -2,30 +2,6 @@
   "predictions": [
     {
       "date": "2026-10-21",
-      "asset": "黃金",
-      "direction": "down",
-      "confidence": 0.45,
-      "regime": "風險偏好增長",
-      "supporting_inferences": [
-        "INF_004"
-      ],
-      "actual_return": -0.0028,
-      "result": "correct"
-    },
-    {
-      "date": "2026-10-21",
-      "asset": "標普500",
-      "direction": "up",
-      "confidence": 0.55,
-      "regime": "風險偏好增長",
-      "supporting_inferences": [
-        "INF_001"
-      ],
-      "actual_return": 0.0058,
-      "result": "correct"
-    },
-    {
-      "date": "2026-10-21",
       "asset": "台股加權指數",
       "direction": "down",
       "confidence": 0.55,
@@ -1065,11 +1041,35 @@
       "supporting_inferences": [
         "INF_FALLBACK_001"
       ],
+      "actual_return": 0.016,
+      "result": "wrong"
+    },
+    {
+      "date": "2026-11-29",
+      "asset": "gold",
+      "direction": "neutral",
+      "confidence": 0.4,
+      "regime": "政策過渡",
+      "supporting_inferences": [
+        "INF_FALLBACK_001"
+      ],
+      "actual_return": 0.0145,
+      "result": "wrong"
+    },
+    {
+      "date": "2026-11-30",
+      "asset": "spx",
+      "direction": "neutral",
+      "confidence": 0.45,
+      "regime": "政策過渡",
+      "supporting_inferences": [
+        "INF_FALLBACK_001"
+      ],
       "actual_return": null,
       "result": null
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "asset": "gold",
       "direction": "neutral",
       "confidence": 0.4,
@@ -1081,6 +1081,6 @@
       "result": null
     }
   ],
-  "brier_score": 0.2306,
-  "last_updated": "2026-11-29T03:31:24.123887+00:00"
+  "brier_score": 0.2295,
+  "last_updated": "2026-11-30T03:59:02.138078+00:00"
 }

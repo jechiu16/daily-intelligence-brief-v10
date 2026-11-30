@@ -1,16 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "entries": [
-    {
-      "date": "2026-09-11",
-      "type": "sustained_attack",
-      "source_id": "DA_005",
-      "regime": "風險偏好增長",
-      "claim": "銅在喊衰退，油在喊供給，這不是同步定價，是兩條不同的軌道。",
-      "narrative": "銅在喊衰退，油在喊供給，這不是同步定價，是兩條不同的軌道。",
-      "data_reference": "Copper 6.5255 (-4.09%) vs Brent 108.49 (+7.19%)"
-    },
     {
       "date": "2026-09-11",
       "type": "risk_insight",
@@ -732,11 +723,19 @@
       "regime": "政策過渡",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4499aa1c-3b17-4bb7-944f-6c4bef8b6f41)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-11-30",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "政策過渡",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4cc2052f-ba71-40fc-a5d9-291d6de35819)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-11-29",
+    "computed_at": "2026-11-30",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -764,15 +763,15 @@
       },
       "tgri": {
         "accuracy": 0.046,
-        "n": 217
+        "n": 218
       },
       "tgri_trend": {
-        "accuracy": 0.241,
-        "n": 108
+        "accuracy": 0.248,
+        "n": 109
       },
       "adiz_intrusions": {
         "accuracy": 0.0,
-        "n": 86
+        "n": 87
       },
       "brent": {
         "accuracy": 0.318,
@@ -820,7 +819,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 200
+        "n": 202
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,

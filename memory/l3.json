@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.45,
+      "current_confidence": 0.5,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1012,6 +1012,11 @@
           "date": "2026-11-29",
           "value": 0.45,
           "note": "聯準會理事 Waller 釋出鷹派信號，市場對 12 月升息預期升溫，壓抑成長股估值；同時台積電正式釋出 1.4nm 製程設計套件，確認 AI 資本支出需求路徑持續推進。"
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0.5,
+          "note": "台積電正式釋出 A14 製程設計套件（PDK）並加速量產時程，顯示 AI 晶片需求強勁；同時聯準會官員持續釋出鷹派信號，市場對高利率環境的擔憂未減。"
         }
       ],
       "invalidators": [
@@ -2221,6 +2226,12 @@
           "date": "2026-11-29",
           "note": "聯準會理事 Waller 釋出鷹派信號，市場對 12 月升息預期升溫，壓抑成長股估值；同時台積電正式釋出 1.4nm 製程設計套件，確認 AI 資本支出需求路徑持續推進。",
           "confidence_delta": -0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-11-30",
+          "note": "台積電正式釋出 A14 製程設計套件（PDK）並加速量產時程，顯示 AI 晶片需求強勁；同時聯準會官員持續釋出鷹派信號，市場對高利率環境的擔憂未減。",
+          "confidence_delta": 0.05,
           "invalidator_triggered": false
         }
       ],
@@ -8948,5 +8959,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-11-29"
+  "last_updated": "2026-11-30"
 }
