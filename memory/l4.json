@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "entries": [
-    {
-      "date": "2026-09-11",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "風險偏好增長",
-      "claim": "今日核心 LLM 格式失敗，fallback 使用量化 regime 機率。六項攻擊中五項成立，一項存記。成立的攻擊共同指向：油價衝擊（Brent +7.19%）未引發避險需求（黃金 -1.22%）、未打擊台股（+0.16%）、未形成風險轉向（VIX 17.84）。因此風險偏好增長 regime 得到側面支持，而非被推翻。但原始分析中多條傳導鏈已被數據否定，需在敘事中刪除。DA_006 因缺乏即時利率路徑數據，保留觀察。",
-      "narrative": "今日市場數值像一場混亂的警報測試：油價單日大漲 7.19%，但黃金反跌 1.22%，銅價跌 4.09%，台股小漲 0.16%，VIX 僅 17.84。原分析試圖把油價衝擊接上避險、風險轉向與外資約束的電路，但每一條都被數據短路。\n\n裁決的結果是風險偏好增長 regime 反而更清晰：低 VIX、正報酬的台股、寬鬆的金融條件（NFCI -0.564）共同指向資金未撤離風險資產。油價更像供給衝擊獨自燃燒，尚未點燃全面避險。唯一未決的是聯準會路徑，需等更即時的利率期貨與通膨預期數據，再決定是否要調降 regime 信心。"
-    },
     {
       "date": "2026-09-12",
       "type": "sustained_attack",
@@ -731,11 +723,19 @@
       "regime": "政策過渡",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4cc2052f-ba71-40fc-a5d9-291d6de35819)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-01",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "政策過渡",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: a2337005-ef2d-4ba9-90f2-6f429c7c6ce0)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-11-30",
+    "computed_at": "2026-12-01",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -763,7 +763,7 @@
       },
       "tgri": {
         "accuracy": 0.046,
-        "n": 218
+        "n": 219
       },
       "tgri_trend": {
         "accuracy": 0.248,
@@ -771,7 +771,7 @@
       },
       "adiz_intrusions": {
         "accuracy": 0.0,
-        "n": 87
+        "n": 88
       },
       "brent": {
         "accuracy": 0.318,
@@ -819,7 +819,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 202
+        "n": 204
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,

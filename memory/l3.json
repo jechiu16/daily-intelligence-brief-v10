@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.5,
+      "current_confidence": 0.45,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1017,6 +1017,11 @@
           "date": "2026-11-30",
           "value": 0.5,
           "note": "台積電正式釋出 A14 製程設計套件（PDK）並加速量產時程，顯示 AI 晶片需求強勁；同時聯準會官員持續釋出鷹派信號，市場對高利率環境的擔憂未減。"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0.45,
+          "note": "台積電A14製程進展順利且外資於11月底回補台股，顯示AI硬需求仍存；然而，聯準會官員維持鷹派立場，且銅價近期因市場擔憂AI資本支出節奏而出現顯著回調。"
         }
       ],
       "invalidators": [
@@ -2232,6 +2237,12 @@
           "date": "2026-11-30",
           "note": "台積電正式釋出 A14 製程設計套件（PDK）並加速量產時程，顯示 AI 晶片需求強勁；同時聯準會官員持續釋出鷹派信號，市場對高利率環境的擔憂未減。",
           "confidence_delta": 0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-12-01",
+          "note": "台積電A14製程進展順利且外資於11月底回補台股，顯示AI硬需求仍存；然而，聯準會官員維持鷹派立場，且銅價近期因市場擔憂AI資本支出節奏而出現顯著回調。",
+          "confidence_delta": -0.05,
           "invalidator_triggered": false
         }
       ],
@@ -8959,5 +8970,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-11-30"
+  "last_updated": "2026-12-01"
 }
