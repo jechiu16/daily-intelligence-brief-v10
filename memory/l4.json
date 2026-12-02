@@ -1,16 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-03",
   "entries": [
-    {
-      "date": "2026-09-12",
-      "type": "sustained_attack",
-      "source_id": "DA_004",
-      "regime": "風險偏好增長",
-      "claim": "全球引擎運轉正常，但台灣這顆汽缸出現敲擊聲，不能當作沒聽見。",
-      "narrative": "全球引擎運轉正常，但台灣這顆汽缸出現敲擊聲，不能當作沒聽見。",
-      "data_reference": "TWSE 46940.49 -0.51%；USD/TWD 31.627 +0.52%；TW foreign net -892.7；TGRI 47.6"
-    },
     {
       "date": "2026-09-12",
       "type": "risk_insight",
@@ -731,11 +722,19 @@
       "regime": "政策過渡",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: a2337005-ef2d-4ba9-90f2-6f429c7c6ce0)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-03",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "風險偏好增長",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 8ee431a0-9864-495f-be67-24014745fb88)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-01",
+    "computed_at": "2026-12-03",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -762,8 +761,8 @@
         "n": 50
       },
       "tgri": {
-        "accuracy": 0.046,
-        "n": 219
+        "accuracy": 0.045,
+        "n": 220
       },
       "tgri_trend": {
         "accuracy": 0.248,
@@ -787,7 +786,7 @@
       },
       "trade_policy_risk": {
         "accuracy": 0.02,
-        "n": 49
+        "n": 50
       },
       "vix": {
         "accuracy": 0.435,
@@ -819,7 +818,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 204
+        "n": 206
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
@@ -856,6 +855,6 @@
     "da_total_attacks": 0,
     "da_sustained_attacks": 0,
     "da_sustained_rate": null,
-    "premortem_scenario_count": 155
+    "premortem_scenario_count": 150
   }
 }

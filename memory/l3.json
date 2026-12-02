@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.45,
+      "current_confidence": 0.4,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1022,6 +1022,11 @@
           "date": "2026-12-01",
           "value": 0.45,
           "note": "台積電A14製程進展順利且外資於11月底回補台股，顯示AI硬需求仍存；然而，聯準會官員維持鷹派立場，且銅價近期因市場擔憂AI資本支出節奏而出現顯著回調。"
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.4,
+          "note": "TSMC 1.4nm 製程進展順利且客戶需求強勁，但 Fed 理事 Waller 等官員暗示 12 月可能採取更激進的升息行動，導致市場對高利率壓縮成長股估值的擔憂加深。"
         }
       ],
       "invalidators": [
@@ -2242,6 +2247,12 @@
         {
           "date": "2026-12-01",
           "note": "台積電A14製程進展順利且外資於11月底回補台股，顯示AI硬需求仍存；然而，聯準會官員維持鷹派立場，且銅價近期因市場擔憂AI資本支出節奏而出現顯著回調。",
+          "confidence_delta": -0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-12-03",
+          "note": "TSMC 1.4nm 製程進展順利且客戶需求強勁，但 Fed 理事 Waller 等官員暗示 12 月可能採取更激進的升息行動，導致市場對高利率壓縮成長股估值的擔憂加深。",
           "confidence_delta": -0.05,
           "invalidator_triggered": false
         }
@@ -8970,5 +8981,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-12-01"
+  "last_updated": "2026-12-02"
 }
