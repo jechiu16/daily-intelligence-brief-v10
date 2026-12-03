@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.4,
+      "current_confidence": 0.45,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1027,6 +1027,11 @@
           "date": "2026-12-03",
           "value": 0.4,
           "note": "TSMC 1.4nm 製程進展順利且客戶需求強勁，但 Fed 理事 Waller 等官員暗示 12 月可能採取更激進的升息行動，導致市場對高利率壓縮成長股估值的擔憂加深。"
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.45,
+          "note": "TSMC 於 IEDM 2026 展示 1.4nm A14 平台並確認進展優於預期，同時 Goldman Sachs 預測 2027 年全球 AI 投資將成長 60%。聯準會官員 Waller 仍維持鷹派立場，市場高度關注即將到來的 12 月利率決策與點陣圖指引。"
         }
       ],
       "invalidators": [
@@ -2254,6 +2259,12 @@
           "date": "2026-12-03",
           "note": "TSMC 1.4nm 製程進展順利且客戶需求強勁，但 Fed 理事 Waller 等官員暗示 12 月可能採取更激進的升息行動，導致市場對高利率壓縮成長股估值的擔憂加深。",
           "confidence_delta": -0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-12-04",
+          "note": "TSMC 於 IEDM 2026 展示 1.4nm A14 平台並確認進展優於預期，同時 Goldman Sachs 預測 2027 年全球 AI 投資將成長 60%。聯準會官員 Waller 仍維持鷹派立場，市場高度關注即將到來的 12 月利率決策與點陣圖指引。",
+          "confidence_delta": 0.05,
           "invalidator_triggered": false
         }
       ],
@@ -8981,5 +8992,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-12-02"
+  "last_updated": "2026-12-03"
 }

@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "entries": [
-    {
-      "date": "2026-09-12",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "風險偏好增長",
-      "claim": "核心 LLM 格式失敗後，備援 regime 判讀依賴 quant_engine 的 regime_probability，其風險偏好增長 0.55 有部分市場數據支撐：SPX +0.86%、VIX -11.21%、銅 +1.39%、NFCI -0.564、殖利率曲線維持正斜率。但同日台灣出現股匯雙弱，顯示地緣尾部風險尚未被吸收。攻擊方僅提供主題，多數無法構成完整命題；其中台灣約束攻擊有數據支撐，故下調信心至 0.50。結論不推翻，但需以低信心運作。",
-      "narrative": "今日的因果鏈起於核心分析引擎的格式失敗，迫使系統以量化 regime 機率的 0.55 backing「風險偏好增長」作為備援判讀。市場數據並未否決這項判讀：標普 +0.86%、VIX 跌至 15.84（-11.21%）、銅 +1.39%、金融情勢指數 -0.564，像一台運轉正常的全球暖氣鍋爐。但台灣出現另類訊號，台股 -0.51%、台幣貶 0.52%、外資賣超 -892.7，顯示 TGRI 47.6 的地緣壓力像一根卡在鍋爐裡的濕柴，尚未熄火卻降低熱效率。\n\nDevil's Advocate 的六個攻擊只有標題、沒有完整推論，近乎空彈匣；其中僅台灣約束攻擊獲得數據支持，因此成立並使原始信心從 0.55 下調至 0.50。油價下跌與美股上漲的方向一致，金價上漲與高實際利率的矛盾則因證據不足，列為待觀察而非翻案。\n\n最終判斷：全球風險偏好增長的主結論仍站得住，但只是半滿的爐火。若下一輪數據顯示 VIX 回升或外資持續撤離台灣，0.50 的信心將不夠支付這份風險帳單。"
-    },
     {
       "date": "2026-09-13",
       "type": "sustained_attack",
@@ -730,11 +722,19 @@
       "regime": "風險偏好增長",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 8ee431a0-9864-495f-be67-24014745fb88)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-04",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "風險偏好增長",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4f355e33-eddd-48ad-b058-935020ab68cd)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-03",
+    "computed_at": "2026-12-04",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -762,15 +762,15 @@
       },
       "tgri": {
         "accuracy": 0.045,
-        "n": 220
+        "n": 221
       },
       "tgri_trend": {
-        "accuracy": 0.248,
-        "n": 109
+        "accuracy": 0.245,
+        "n": 110
       },
       "adiz_intrusions": {
         "accuracy": 0.0,
-        "n": 88
+        "n": 89
       },
       "brent": {
         "accuracy": 0.318,
@@ -818,7 +818,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 206
+        "n": 208
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
