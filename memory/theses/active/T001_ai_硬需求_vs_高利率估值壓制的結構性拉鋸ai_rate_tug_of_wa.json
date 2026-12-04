@@ -8,7 +8,7 @@
   "source": "analyst_auto",
   "deadline": "",
   "initial_confidence": 0.95,
-  "current_confidence": 0.45,
+  "current_confidence": 0.5,
   "confidence_history": [
     {
       "date": "2026-04-12",
@@ -1029,6 +1029,11 @@
       "date": "2026-12-04",
       "value": 0.45,
       "note": "TSMC 於 IEDM 2026 展示 1.4nm A14 平台並確認進展優於預期，同時 Goldman Sachs 預測 2027 年全球 AI 投資將成長 60%。聯準會官員 Waller 仍維持鷹派立場，市場高度關注即將到來的 12 月利率決策與點陣圖指引。"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 0.5,
+      "note": "TSMC 1.4nm 製程進展順利且客戶需求強勁，同時大型科技公司 2027 年 AI 資本支出預算持續擴大。然而，聯準會官員釋出鷹派信號，市場對 12 月升息預期穩固，高利率環境持續對成長股估值造成壓力。"
     }
   ],
   "invalidators": [
@@ -2261,6 +2266,12 @@
     {
       "date": "2026-12-04",
       "note": "TSMC 於 IEDM 2026 展示 1.4nm A14 平台並確認進展優於預期，同時 Goldman Sachs 預測 2027 年全球 AI 投資將成長 60%。聯準會官員 Waller 仍維持鷹派立場，市場高度關注即將到來的 12 月利率決策與點陣圖指引。",
+      "confidence_delta": 0.05,
+      "invalidator_triggered": false
+    },
+    {
+      "date": "2026-12-04",
+      "note": "TSMC 1.4nm 製程進展順利且客戶需求強勁，同時大型科技公司 2027 年 AI 資本支出預算持續擴大。然而，聯準會官員釋出鷹派信號，市場對 12 月升息預期穩固，高利率環境持續對成長股估值造成壓力。",
       "confidence_delta": 0.05,
       "invalidator_triggered": false
     }
