@@ -1,16 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "entries": [
-    {
-      "date": "2026-09-13",
-      "type": "sustained_attack",
-      "source_id": "DA_002",
-      "regime": "政策過渡",
-      "claim": "用一天的賣超去畫未來一週的走勢，就像用一根蠟燭的火光丈量整座房子的寬度。",
-      "narrative": "用一天的賣超去畫未來一週的走勢，就像用一根蠟燭的火光丈量整座房子的寬度。",
-      "data_reference": "tw_foreign_net=-892.7、TWSE=-1.61%、TGRI=40.6（系統狀態）"
-    },
     {
       "date": "2026-09-13",
       "type": "sustained_attack",
@@ -730,11 +721,19 @@
       "regime": "政策過渡",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 1c646de2-b9a2-4776-9b38-8684738f642b)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-05",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "政策過渡",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 0c45b79e-1686-4ca6-a657-3a20e6c3d001)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-04",
+    "computed_at": "2026-12-05",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -762,15 +761,15 @@
       },
       "tgri": {
         "accuracy": 0.045,
-        "n": 221
+        "n": 223
       },
       "tgri_trend": {
-        "accuracy": 0.245,
-        "n": 110
+        "accuracy": 0.243,
+        "n": 111
       },
       "adiz_intrusions": {
         "accuracy": 0.0,
-        "n": 89
+        "n": 90
       },
       "brent": {
         "accuracy": 0.318,
@@ -786,7 +785,7 @@
       },
       "trade_policy_risk": {
         "accuracy": 0.02,
-        "n": 50
+        "n": 51
       },
       "vix": {
         "accuracy": 0.435,
@@ -818,7 +817,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 208
+        "n": 212
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,

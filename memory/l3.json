@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.5,
+      "current_confidence": 0.55,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1037,6 +1037,11 @@
           "date": "2026-12-04",
           "value": 0.5,
           "note": "TSMC 1.4nm 製程進展順利且客戶需求強勁，同時大型科技公司 2027 年 AI 資本支出預算持續擴大。然而，聯準會官員釋出鷹派信號，市場對 12 月升息預期穩固，高利率環境持續對成長股估值造成壓力。"
+        },
+        {
+          "date": "2026-12-05",
+          "value": 0.55,
+          "note": "聯準會理事 Waller 呼籲 12 月可能需升息 50 個基點以抑制通膨，同時 10 年期 TIPS 殖利率已逼近 3% 關卡。另一方面，台積電 1.4nm 製程進展順利且 AI 基礎設施資本支出預期持續強勁，維持了 AI 硬需求的結構性支撐。"
         }
       ],
       "invalidators": [
@@ -2275,6 +2280,12 @@
         {
           "date": "2026-12-04",
           "note": "TSMC 1.4nm 製程進展順利且客戶需求強勁，同時大型科技公司 2027 年 AI 資本支出預算持續擴大。然而，聯準會官員釋出鷹派信號，市場對 12 月升息預期穩固，高利率環境持續對成長股估值造成壓力。",
+          "confidence_delta": 0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-12-05",
+          "note": "聯準會理事 Waller 呼籲 12 月可能需升息 50 個基點以抑制通膨，同時 10 年期 TIPS 殖利率已逼近 3% 關卡。另一方面，台積電 1.4nm 製程進展順利且 AI 基礎設施資本支出預期持續強勁，維持了 AI 硬需求的結構性支撐。",
           "confidence_delta": 0.05,
           "invalidator_triggered": false
         }
@@ -9003,5 +9014,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-12-04"
+  "last_updated": "2026-12-05"
 }
