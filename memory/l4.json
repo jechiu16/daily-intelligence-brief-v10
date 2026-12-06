@@ -1,16 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "entries": [
-    {
-      "date": "2026-09-13",
-      "type": "sustained_attack",
-      "source_id": "DA_006",
-      "regime": "政策過渡",
-      "claim": "同一張桌子，美國在慶祝，亞洲在買單，這不是一場統一的派對，而是一場分化。",
-      "narrative": "同一張桌子，美國在慶祝，亞洲在買單，這不是一場統一的派對，而是一場分化。",
-      "data_reference": "SPX=+0.86%、VIX=-11.21%、TWSE=-1.61%、Nikkei=-1.93%、tw_foreign_net=-892.7"
-    },
     {
       "date": "2026-09-13",
       "type": "risk_insight",
@@ -729,11 +720,19 @@
       "regime": "政策過渡",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 0c45b79e-1686-4ca6-a657-3a20e6c3d001)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-06",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "政策過渡",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: b3ef727f-199f-49bf-82bf-4985c039ec29)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-05",
+    "computed_at": "2026-12-06",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -761,7 +760,7 @@
       },
       "tgri": {
         "accuracy": 0.045,
-        "n": 223
+        "n": 224
       },
       "tgri_trend": {
         "accuracy": 0.243,
@@ -769,7 +768,7 @@
       },
       "adiz_intrusions": {
         "accuracy": 0.0,
-        "n": 90
+        "n": 91
       },
       "brent": {
         "accuracy": 0.318,
@@ -817,7 +816,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 212
+        "n": 214
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,

@@ -8,7 +8,7 @@
   "source": "analyst_auto",
   "deadline": "",
   "initial_confidence": 0.95,
-  "current_confidence": 0.55,
+  "current_confidence": 0.6,
   "confidence_history": [
     {
       "date": "2026-04-12",
@@ -1039,6 +1039,11 @@
       "date": "2026-12-05",
       "value": 0.55,
       "note": "聯準會理事 Waller 呼籲 12 月可能需升息 50 個基點以抑制通膨，同時 10 年期 TIPS 殖利率已逼近 3% 關卡。另一方面，台積電 1.4nm 製程進展順利且 AI 基礎設施資本支出預期持續強勁，維持了 AI 硬需求的結構性支撐。"
+    },
+    {
+      "date": "2026-12-06",
+      "value": 0.6,
+      "note": "台積電 1.4nm 製程進展順利且獲得客戶設計導入，顯示 AI 硬體需求強勁；同時聯準會官員 Waller 等人持續釋出鷹派信號，市場高度關注即將到來的利率決策與點陣圖。"
     }
   ],
   "invalidators": [
@@ -2283,6 +2288,12 @@
     {
       "date": "2026-12-05",
       "note": "聯準會理事 Waller 呼籲 12 月可能需升息 50 個基點以抑制通膨，同時 10 年期 TIPS 殖利率已逼近 3% 關卡。另一方面，台積電 1.4nm 製程進展順利且 AI 基礎設施資本支出預期持續強勁，維持了 AI 硬需求的結構性支撐。",
+      "confidence_delta": 0.05,
+      "invalidator_triggered": false
+    },
+    {
+      "date": "2026-12-06",
+      "note": "台積電 1.4nm 製程進展順利且獲得客戶設計導入，顯示 AI 硬體需求強勁；同時聯準會官員 Waller 等人持續釋出鷹派信號，市場高度關注即將到來的利率決策與點陣圖。",
       "confidence_delta": 0.05,
       "invalidator_triggered": false
     }
