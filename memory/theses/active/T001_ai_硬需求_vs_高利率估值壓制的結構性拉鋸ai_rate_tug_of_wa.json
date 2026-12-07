@@ -8,7 +8,7 @@
   "source": "analyst_auto",
   "deadline": "",
   "initial_confidence": 0.95,
-  "current_confidence": 0.6,
+  "current_confidence": 0.65,
   "confidence_history": [
     {
       "date": "2026-04-12",
@@ -1044,6 +1044,11 @@
       "date": "2026-12-06",
       "value": 0.6,
       "note": "台積電 1.4nm 製程進展順利且獲得客戶設計導入，顯示 AI 硬體需求強勁；同時聯準會官員 Waller 等人持續釋出鷹派信號，市場高度關注即將到來的利率決策與點陣圖。"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 0.65,
+      "note": "台積電於 12 月初展示 1.4nm 技術並推進亞利桑那州廠區建設，顯示 AI 資本支出需求依然強勁。同時，聯準會官員對抗通膨的鷹派立場未變，市場正密切關注即將到來的利率決策與點陣圖。"
     }
   ],
   "invalidators": [
@@ -2294,6 +2299,12 @@
     {
       "date": "2026-12-06",
       "note": "台積電 1.4nm 製程進展順利且獲得客戶設計導入，顯示 AI 硬體需求強勁；同時聯準會官員 Waller 等人持續釋出鷹派信號，市場高度關注即將到來的利率決策與點陣圖。",
+      "confidence_delta": 0.05,
+      "invalidator_triggered": false
+    },
+    {
+      "date": "2026-12-07",
+      "note": "台積電於 12 月初展示 1.4nm 技術並推進亞利桑那州廠區建設，顯示 AI 資本支出需求依然強勁。同時，聯準會官員對抗通膨的鷹派立場未變，市場正密切關注即將到來的利率決策與點陣圖。",
       "confidence_delta": 0.05,
       "invalidator_triggered": false
     }
