@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.65,
+      "current_confidence": 0.6,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1052,6 +1052,11 @@
           "date": "2026-12-07",
           "value": 0.65,
           "note": "台積電於 12 月初展示 1.4nm 技術並推進亞利桑那州廠區建設，顯示 AI 資本支出需求依然強勁。同時，聯準會官員對抗通膨的鷹派立場未變，市場正密切關注即將到來的利率決策與點陣圖。"
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0.6,
+          "note": "台積電 A14 製程設計套件發布顯示 AI 硬體需求強勁，但最新數據顯示部分雲端基礎設施支出預測遭下修，且高利率環境持續對成長股估值構成壓力。"
         }
       ],
       "invalidators": [
@@ -2309,6 +2314,12 @@
           "date": "2026-12-07",
           "note": "台積電於 12 月初展示 1.4nm 技術並推進亞利桑那州廠區建設，顯示 AI 資本支出需求依然強勁。同時，聯準會官員對抗通膨的鷹派立場未變，市場正密切關注即將到來的利率決策與點陣圖。",
           "confidence_delta": 0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-12-08",
+          "note": "台積電 A14 製程設計套件發布顯示 AI 硬體需求強勁，但最新數據顯示部分雲端基礎設施支出預測遭下修，且高利率環境持續對成長股估值構成壓力。",
+          "confidence_delta": -0.05,
           "invalidator_triggered": false
         }
       ],
@@ -9036,5 +9047,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-12-07"
+  "last_updated": "2026-12-08"
 }

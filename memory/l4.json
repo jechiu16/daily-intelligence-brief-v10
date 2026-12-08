@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "entries": [
-    {
-      "date": "2026-09-14",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "政策過渡",
-      "claim": "Devil's Advocate 五項攻擊均未提供具體主張與證據，故全部以 NOTED 存記，無法形成推翻分析師結論的裁決。但風險官主動發現兩項數據完整性問題：breakeven_5y5y 與 brent_wti_spread 的 tension_note 與數值相互矛盾，可能干擾 INF_005 的證據鏈。此外，NFCI -0.564 與量化模型 risk-on 機率 0.55 與當前 regime『政策過渡』不一致，構成 INF_001 的潛在反向拉力。基於上述理由，下調 INF_005 與 INF_001 的信心，整體結論仍可維持，但需在能源通膨黏性與美股上漲性質上收斂語氣。",
-      "narrative": "今日的因果鏈始於布蘭特原油重返 107 美元上方，WTI 同步走強，但 SPX 上漲 0.86%、VIX 暴跌 11.21% 至 15.84，呈現油價風險溢價與風險資產樂觀並存。分析師解讀為 FOMC 前低波動下的部位回補，非結構性風險偏好；然而系統內 regime_probability 給出風險偏好增長 0.55，NFCI -0.564 顯示金融條件極度寬鬆，兩者構成相反拉力。\n\nDevil's Advocate 五項攻擊均缺乏具體主張與證據，以 NOTED 存記，無法推翻結論。但風險官主動降低 INF_005 信心 0.05：5y5y 平衡通膨率數據品質存疑，若 2.32% 為真，油價反彈並未推升長期通膨預期，直接削弱『能源黏性→升息定價』的傳導鏈。INF_001 亦因寬鬆金融條件與模型信號下修 0.03。\n\n總體結論仍站得住，但原始分析在能源通膨黏性與美股上漲性質兩點上需要收斂語氣。修正後的判斷是：油價提供短期擾動，但利率路徑的再定價證據不足；美股上漲更可能是低波動下的部位回補，然而寬鬆金融條件使得『真實風險偏好回升』的尾部不能排除。"
-    },
     {
       "date": "2026-09-15",
       "type": "risk_insight",
@@ -728,11 +720,19 @@
       "regime": "政策過渡",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 672b0998-8a1d-405c-9465-d04b783d93c9)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-08",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "政策過渡",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 42542686-5705-48db-86d4-124731d9c2eb)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-07",
+    "computed_at": "2026-12-08",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -760,7 +760,7 @@
       },
       "tgri": {
         "accuracy": 0.044,
-        "n": 225
+        "n": 226
       },
       "tgri_trend": {
         "accuracy": 0.25,
@@ -796,7 +796,7 @@
       },
       "semiconductor_concentration": {
         "accuracy": 0.0,
-        "n": 63
+        "n": 64
       },
       "breakeven_5y5y": {
         "accuracy": 0.0,
@@ -816,7 +816,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 216
+        "n": 218
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
