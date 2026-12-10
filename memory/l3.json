@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.65,
+      "current_confidence": 0.7,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1062,6 +1062,11 @@
           "date": "2026-12-09",
           "value": 0.65,
           "note": "台積電提前揭露 1.4nm 技術細節並加速開發進程，顯示 AI 資本支出需求強勁；同時聯準會官員維持鷹派立場，且 TIPS 實質利率維持高檔，持續壓制市場估值。"
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0.7,
+          "note": "聯準會於 12 月會議升息 25 基點並上調 2027 年利率點陣圖，顯示抗通膨決心；同時台積電 1.4nm 製程進展順利且獲得客戶強勁需求，持續支撐 AI 資本支出結構。"
         }
       ],
       "invalidators": [
@@ -2330,6 +2335,12 @@
         {
           "date": "2026-12-09",
           "note": "台積電提前揭露 1.4nm 技術細節並加速開發進程，顯示 AI 資本支出需求強勁；同時聯準會官員維持鷹派立場，且 TIPS 實質利率維持高檔，持續壓制市場估值。",
+          "confidence_delta": 0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-12-10",
+          "note": "聯準會於 12 月會議升息 25 基點並上調 2027 年利率點陣圖，顯示抗通膨決心；同時台積電 1.4nm 製程進展順利且獲得客戶強勁需求，持續支撐 AI 資本支出結構。",
           "confidence_delta": 0.05,
           "invalidator_triggered": false
         }
@@ -9058,5 +9069,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-12-09"
+  "last_updated": "2026-12-10"
 }

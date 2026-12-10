@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "entries": [
-    {
-      "date": "2026-09-16",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "風險偏好增長",
-      "claim": "五項對立攻擊皆缺乏可驗證的量化命題與證據鍵，無法進行正式數據對決。從未被引用的發現附錄來看，商品端強勁（Brent +2.51%、WTI +3.83%），股票端偏弱（SPX -0.45%、TWSE -0.70%），VIX 17.2 仍低，顯示 regime 0.55 的『風險偏好增長』並非單向確認，但也沒有達到需要推翻的證據強度。TGRI 數據缺口是今日唯一必須修正的硬傷。",
-      "narrative": "今日分析師主模型未輸出可解析 JSON，備援改採 quant_engine regime_probability，其中『風險偏好增長』為 0.55，但政策過渡 0.2、滯脹 0.15，顯示這是一個未收斂的過渡狀態。五項對立攻擊皆未附證據鍵，也無可檢驗的量化宣稱，因此僅能存記，無法推翻結論。從未引用數據看：SPX -0.45%、TWSE -0.70% 顯示股票端偏弱，但 Brent +2.51%、WTI +3.83%、銅 +1.81% 的商品端強勁，VIX 17.2 未達恐慌水準，黃金 -0.78% 顯示避險買盤並未啟動，美元指數僅 +0.25%。這不是單向 Risk-On，而是一場由能源與利率主導的拉鋸，0.55 的信心恰好反映這種未定。TGRI 39.4 的引用無法在輸入數據中找到，屬於數據完整性缺口；地緣政治段落因此缺乏可驗證錨點。整體而言，原始分析無重大事實錯誤，結論在現有證據下成立，但必須補上 TGRI 來源與時效，否則不得作為後續推論的支撐。"
-    },
     {
       "date": "2026-09-17",
       "type": "risk_insight",
@@ -728,11 +720,19 @@
       "regime": "政策過渡",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 6c086933-936b-4067-a4ad-e341e287b4ee)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-10",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "政策過渡",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 86706f89-d384-4928-b44f-a41dc3d504bc)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-09",
+    "computed_at": "2026-12-10",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -760,11 +760,11 @@
       },
       "tgri": {
         "accuracy": 0.044,
-        "n": 227
+        "n": 228
       },
       "tgri_trend": {
-        "accuracy": 0.25,
-        "n": 112
+        "accuracy": 0.248,
+        "n": 113
       },
       "adiz_intrusions": {
         "accuracy": 0.0,
@@ -784,7 +784,7 @@
       },
       "trade_policy_risk": {
         "accuracy": 0.019,
-        "n": 53
+        "n": 54
       },
       "vix": {
         "accuracy": 0.435,
@@ -816,7 +816,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 220
+        "n": 222
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
