@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "entries": [
-    {
-      "date": "2026-09-17",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "政策過渡",
-      "claim": "裁決聚焦於避險切換定性是否過度。股票與波動率攻擊因忽略美元與油價的跨資產信號而被駁回（OVERRULED）；利率與美元攻擊因缺乏即時定價數據而存記（NOTED）；整體『利空出盡』反彈假設被數據否決（OVERRULED）。唯一事實錯誤為 INF_002 誇大布蘭特跌幅，已下修其信心。",
-      "narrative": "今日因果鏈始於 FOMC 升息 25bp：美元指數 +0.68% 至 100.33、布蘭特 -3.98% 至 104.42、標普 -0.45%，分析師據此判定避險切換，但 VIX 17.71 與 NFCI -0.56 顯示恐慌未啟動。\n\n攻擊方以股票跌幅小、低波動、金價未漲否定切換，但都忽略了美元與油價是同一條軌道；油價重挫的幅度比股市的沉默更有說服力。『利空出盡』反彈的假設被數據否決：FedWatch 機率僅 61.4%，油價跌近 4%、美元站上 100，這不是出盡，而是定價仍在滲透。唯一修正：INF_002 稱布蘭特跌幅逾 4%，實為 3.98%，僅 WTI 逾 4%；主軸未變，但精確是護欄。"
-    },
     {
       "date": "2026-09-18",
       "type": "sustained_attack",
@@ -728,11 +720,19 @@
       "regime": "政策過渡",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 86706f89-d384-4928-b44f-a41dc3d504bc)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-11",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "政策過渡",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 00f2b0b1-4c06-476d-a064-ba1ae017d0e8)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-10",
+    "computed_at": "2026-12-11",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -760,11 +760,11 @@
       },
       "tgri": {
         "accuracy": 0.044,
-        "n": 228
+        "n": 229
       },
       "tgri_trend": {
-        "accuracy": 0.248,
-        "n": 113
+        "accuracy": 0.246,
+        "n": 114
       },
       "adiz_intrusions": {
         "accuracy": 0.0,
@@ -783,8 +783,8 @@
         "n": 33
       },
       "trade_policy_risk": {
-        "accuracy": 0.019,
-        "n": 54
+        "accuracy": 0.018,
+        "n": 55
       },
       "vix": {
         "accuracy": 0.435,
@@ -816,7 +816,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 222
+        "n": 224
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,

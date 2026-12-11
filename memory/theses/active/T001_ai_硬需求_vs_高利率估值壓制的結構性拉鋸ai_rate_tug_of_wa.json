@@ -8,7 +8,7 @@
   "source": "analyst_auto",
   "deadline": "",
   "initial_confidence": 0.95,
-  "current_confidence": 0.7,
+  "current_confidence": 0.75,
   "confidence_history": [
     {
       "date": "2026-04-12",
@@ -1064,6 +1064,11 @@
       "date": "2026-12-10",
       "value": 0.7,
       "note": "聯準會於 12 月會議升息 25 基點並上調 2027 年利率點陣圖，顯示抗通膨決心；同時台積電 1.4nm 製程進展順利且獲得客戶強勁需求，持續支撐 AI 資本支出結構。"
+    },
+    {
+      "date": "2026-12-11",
+      "value": 0.75,
+      "note": "台積電 1.4nm 製程進展超前且 AI 需求強勁，同時 Dell'Oro 報告顯示第三季資料中心資本支出年增 95%；聯準會本週升息 25 基點並透過點陣圖釋出鷹派訊號，顯示高利率環境將延續至 2027 年。"
     }
   ],
   "invalidators": [
@@ -2338,6 +2343,12 @@
     {
       "date": "2026-12-10",
       "note": "聯準會於 12 月會議升息 25 基點並上調 2027 年利率點陣圖，顯示抗通膨決心；同時台積電 1.4nm 製程進展順利且獲得客戶強勁需求，持續支撐 AI 資本支出結構。",
+      "confidence_delta": 0.05,
+      "invalidator_triggered": false
+    },
+    {
+      "date": "2026-12-11",
+      "note": "台積電 1.4nm 製程進展超前且 AI 需求強勁，同時 Dell'Oro 報告顯示第三季資料中心資本支出年增 95%；聯準會本週升息 25 基點並透過點陣圖釋出鷹派訊號，顯示高利率環境將延續至 2027 年。",
       "confidence_delta": 0.05,
       "invalidator_triggered": false
     }
