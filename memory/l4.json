@@ -1,16 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "entries": [
-    {
-      "date": "2026-09-18",
-      "type": "sustained_attack",
-      "source_id": "DA_004",
-      "regime": "政策過渡",
-      "claim": "高實質利率像鉛塊，沉沉壓在成長股估值的天平上。",
-      "narrative": "高實質利率像鉛塊，沉沉壓在成長股估值的天平上。",
-      "data_reference": "US10Y=5.01%；TIPS_10Y=2.68%（實質利率≈2.33%）"
-    },
     {
       "date": "2026-09-18",
       "type": "risk_insight",
@@ -728,11 +719,19 @@
       "regime": "政策過渡",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 00f2b0b1-4c06-476d-a064-ba1ae017d0e8)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-12",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "政策過渡",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 24da2dec-b5f9-4fc3-9a3e-e20d80f2db2b)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-11",
+    "computed_at": "2026-12-12",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -759,8 +758,8 @@
         "n": 50
       },
       "tgri": {
-        "accuracy": 0.044,
-        "n": 229
+        "accuracy": 0.043,
+        "n": 230
       },
       "tgri_trend": {
         "accuracy": 0.246,
@@ -784,7 +783,7 @@
       },
       "trade_policy_risk": {
         "accuracy": 0.018,
-        "n": 55
+        "n": 56
       },
       "vix": {
         "accuracy": 0.435,
@@ -816,7 +815,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 224
+        "n": 226
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
