@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "entries": [
-    {
-      "date": "2026-09-18",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "政策過渡",
-      "claim": "整體裁決：風險資產的「利空出盡」基調獲得數據支持，但利率攻擊成立、INF_006 歷史類比失誤，需修正；波動率、避險需求、美元三個目標均屬未定之數。BOJ 情境是今日最大不確定性：若維持不變且偏鴿，所有保守判斷失效；若升息，則 INF_003 的下行風險成立。當前 coverage 0.79，Brier 0.2535，無系統性數據造假。",
-      "narrative": "今日盤面以 FOMC 升息落地、NFCI -0.56、VIX 15.44 三點為錨，建構了「利空出盡」的風險偏好回升鏈：油價跌、銅價漲（+3.11%）、SPX +1.14%，指向成本紓解而非需求衰退。對立力量對風險資產的攻擊缺少可檢驗數值，被數據駁回；但利率線索 US10Y 5.01% 與 TIPS 2.68% 隱含約 2.33% 實質利率，形成對成長股估值的真實鉛塊，此攻擊成立。\nINF_006 引用歷史類比宣稱 14 日黃金下跌機率偏高，但歷史區塊的三筆結果為空、相似度為 null，如同用空抽屜當證物，此宣稱必須撤銷。波動率、避險需求、美元三個目標均缺乏方向性數據，保留觀察。BOJ 今日決策是最大未爆彈：若按兵不動且偏鴿，保守判斷全面讓位；若升息，INF_003 的下行風險成立。"
-    },
     {
       "date": "2026-09-19",
       "type": "risk_insight",
@@ -727,11 +719,19 @@
       "regime": "政策過渡",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 24da2dec-b5f9-4fc3-9a3e-e20d80f2db2b)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-13",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "政策過渡",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 0d65bf3d-3986-4f25-867d-1e1310aa511b)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-12",
+    "computed_at": "2026-12-13",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -759,11 +759,11 @@
       },
       "tgri": {
         "accuracy": 0.043,
-        "n": 230
+        "n": 231
       },
       "tgri_trend": {
-        "accuracy": 0.246,
-        "n": 114
+        "accuracy": 0.252,
+        "n": 115
       },
       "adiz_intrusions": {
         "accuracy": 0.0,
@@ -783,7 +783,7 @@
       },
       "trade_policy_risk": {
         "accuracy": 0.018,
-        "n": 56
+        "n": 57
       },
       "vix": {
         "accuracy": 0.435,
@@ -815,7 +815,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 226
+        "n": 228
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,

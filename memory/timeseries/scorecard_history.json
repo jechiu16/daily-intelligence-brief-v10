@@ -2293,5 +2293,16 @@
     "total_predictions": 90,
     "correct": 35,
     "wrong": 55
+  },
+  {
+    "date": "2026-12-13",
+    "brier_score": 0.2413,
+    "brier_by_asset": {
+      "spx": 0.2469,
+      "gold": 0.2356
+    },
+    "total_predictions": 90,
+    "correct": 37,
+    "wrong": 53
   }
 ]
