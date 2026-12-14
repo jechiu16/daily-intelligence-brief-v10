@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "entries": [
-    {
-      "date": "2026-09-19",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "政策過渡",
-      "claim": "今日裁決核心在於區分供給溢價消退與需求崩壞。數據顯示銅價與股市上漲同步，否證需求崩壞假說，分析師對油價下跌的利多解讀成立。但 BOJ 升息後的套利平倉時滯風險尚未被數據排除，應下修 INF_002 信心並持續監測 USDJPY 與 VIX 聯動。",
-      "narrative": "今日油價暴跌（Brent -5.77%、WTI -6.32%）引發分析師推斷供給風險溢價解體，視為風險資產成本緩解利多。此推論獲得 SPX 站穩 7650、VIX 降至 14.81 的印證。攻擊方指出，若暴跌實為需求崩壞前兆，銅價與 BDI 的走強僅是滯後迴光，股市將迎融漲後修正。然而，銅價單日上漲 1.96%（6.7155）直接反駁需求崩壞：若需求崩壞，銅價應如退潮般下跌，而非逆勢走高。因此攻擊被駁回，分析師對油價下跌的利多解讀成立。\n\n第二攻擊聚焦 BOJ 升息後的套利平倉時滯風險，指出 USDJPY 未升值（156.855）可能只是利差結構下的暫時現象，VIX 14.81 的低基期可能放大後續波動。此邏輯合理，但當前無平倉跡象，且歷史類比缺乏有效 outcome 數據，故存記觀察，並將 INF_002 信心下修 0.05。\n\n整體而言，今日市場走勢與供給溢價解體敘事一致，但需密切監測後續需求數據（如韓國出口、PMI）以防範需求反轉。在套利平倉時滯風險未清除前，對低波動率環境不宜過度自滿。"
-    },
     {
       "date": "2026-09-20",
       "type": "risk_insight",
@@ -727,11 +719,19 @@
       "regime": "政策過渡",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 0d65bf3d-3986-4f25-867d-1e1310aa511b)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-14",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "政策過渡",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: bcfddd12-50cf-4121-85e7-8de32984faca)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-13",
+    "computed_at": "2026-12-14",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -759,7 +759,7 @@
       },
       "tgri": {
         "accuracy": 0.043,
-        "n": 231
+        "n": 232
       },
       "tgri_trend": {
         "accuracy": 0.252,
@@ -782,8 +782,8 @@
         "n": 33
       },
       "trade_policy_risk": {
-        "accuracy": 0.018,
-        "n": 57
+        "accuracy": 0.017,
+        "n": 58
       },
       "vix": {
         "accuracy": 0.435,
@@ -815,7 +815,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 228
+        "n": 230
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,

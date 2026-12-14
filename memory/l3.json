@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.75,
+      "current_confidence": 0.7,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1082,6 +1082,11 @@
           "date": "2026-12-13",
           "value": 0.75,
           "note": "聯準會理事 Waller 明確表示支持升息以應對黏性通膨，且點陣圖顯示 2027 年仍有 2 至 3 次升息空間。儘管 AI 資本支出需求依然強勁，但高利率預期已導致部分數據中心建設項目因融資成本上升而出現暫停跡象。"
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0.7,
+          "note": "TSMC 揭露 1.4nm 技術進展顯示 AI 硬體需求穩健，但聯準會官員 Waller 等人重申鷹派立場並暗示 2027 年將持續升息，且 10 年期 TIPS 實質利率維持在 2.7% 以上的高位，加劇市場對高估值科技股的壓制。"
         }
       ],
       "invalidators": [
@@ -2374,6 +2379,12 @@
         {
           "date": "2026-12-13",
           "note": "聯準會理事 Waller 明確表示支持升息以應對黏性通膨，且點陣圖顯示 2027 年仍有 2 至 3 次升息空間。儘管 AI 資本支出需求依然強勁，但高利率預期已導致部分數據中心建設項目因融資成本上升而出現暫停跡象。",
+          "confidence_delta": -0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-12-14",
+          "note": "TSMC 揭露 1.4nm 技術進展顯示 AI 硬體需求穩健，但聯準會官員 Waller 等人重申鷹派立場並暗示 2027 年將持續升息，且 10 年期 TIPS 實質利率維持在 2.7% 以上的高位，加劇市場對高估值科技股的壓制。",
           "confidence_delta": -0.05,
           "invalidator_triggered": false
         }
@@ -9102,5 +9113,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-12-13"
+  "last_updated": "2026-12-14"
 }
