@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "entries": [
-    {
-      "date": "2026-09-20",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "風險偏好增長",
-      "claim": "今日核心 LLM 格式失敗，分析師被迫以 quant_engine 的 regime_probability 0.55 作為備援，指向「風險偏好增長」。Devil's Advocate 的五個攻擊皆未附具體論點與 evidence_keys，無法構成可裁決的對立力量。我改用發現附錄數據進行交叉檢查：VIX 14.81（-4.08%）、SPX/TWSE/Nikkei 同步上漲、DXY 持平、黃金僅 +0.57%，市場定價與 fallback regime 一致。但 TGRI 34.9 缺乏數據來源，US CPI 已過期、韓國出口異常、Brent 103.87 偏高，這些盲區使信心下調至保守水準。最終 regime 判定維持，但屬低信心維持。",
-      "narrative": "今日核心 LLM 未能輸出可解析 JSON，分析師被迫退回量化 regime_probability，其最高機率 0.55 指向「風險偏好增長」。Devil's Advocate 的五個攻擊圍繞風險資產、波動率、避險需求、利率與美元，但全部缺少具體論點與 evidence_keys，形同無的放矢。我改以發現附錄數據對決：SPX 7650.5（+0.17%）、VIX 14.81（-4.08%）、Nikkei +1.38%、TWSE +1.93%，股市普漲且波動率收斂，直接支持風險偏好；DXY 持平、黃金僅 +0.57%，未見避險主導。因此五個攻擊皆 NOTED，未構成推翻。\n但 Brent 103.87 仍高、US10Y 4.94、韓國出口異常，像屋頂未修的漏水點，提醒風險偏好不是晴天保證。我將兩條 fallback 推論信心各調降 0.05，反映數據鏈不完整；最終 regime 判定維持，但 confidence 0.55 已含保守性。"
-    },
     {
       "date": "2026-09-21",
       "type": "risk_insight",
@@ -727,11 +719,19 @@
       "regime": "政策過渡",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: bcfddd12-50cf-4121-85e7-8de32984faca)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-16",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "政策過渡",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 45d1f63c-62d4-428c-abfa-ddd750c58e25)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-14",
+    "computed_at": "2026-12-16",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -759,7 +759,7 @@
       },
       "tgri": {
         "accuracy": 0.043,
-        "n": 232
+        "n": 233
       },
       "tgri_trend": {
         "accuracy": 0.252,
@@ -783,7 +783,7 @@
       },
       "trade_policy_risk": {
         "accuracy": 0.017,
-        "n": 58
+        "n": 59
       },
       "vix": {
         "accuracy": 0.435,
@@ -815,7 +815,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 230
+        "n": 232
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
@@ -852,6 +852,6 @@
     "da_total_attacks": 0,
     "da_sustained_attacks": 0,
     "da_sustained_rate": null,
-    "premortem_scenario_count": 150
+    "premortem_scenario_count": 145
   }
 }
