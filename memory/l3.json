@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.65,
+      "current_confidence": 0.6,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1092,6 +1092,11 @@
           "date": "2026-12-16",
           "value": 0.65,
           "note": "聯準會理事 Waller 明確支持升息並強調 dot plot 的鷹派意涵，顯示貨幣政策將維持緊縮；儘管 AI 資本支出需求依然強勁，但市場對高利率環境下的估值修正壓力日益敏感。"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.6,
+          "note": "TSMC 提前揭露 1.4nm 技術細節顯示 AI 硬體需求強勁，但聯準會理事 Waller 明確表態支持鷹派點陣圖，加上市場對大型科技公司資本支出回報率的質疑升溫，加劇了估值壓力。"
         }
       ],
       "invalidators": [
@@ -2396,6 +2401,12 @@
         {
           "date": "2026-12-16",
           "note": "聯準會理事 Waller 明確支持升息並強調 dot plot 的鷹派意涵，顯示貨幣政策將維持緊縮；儘管 AI 資本支出需求依然強勁，但市場對高利率環境下的估值修正壓力日益敏感。",
+          "confidence_delta": -0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-12-16",
+          "note": "TSMC 提前揭露 1.4nm 技術細節顯示 AI 硬體需求強勁，但聯準會理事 Waller 明確表態支持鷹派點陣圖，加上市場對大型科技公司資本支出回報率的質疑升溫，加劇了估值壓力。",
           "confidence_delta": -0.05,
           "invalidator_triggered": false
         }
@@ -9124,5 +9135,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-12-15"
+  "last_updated": "2026-12-16"
 }
