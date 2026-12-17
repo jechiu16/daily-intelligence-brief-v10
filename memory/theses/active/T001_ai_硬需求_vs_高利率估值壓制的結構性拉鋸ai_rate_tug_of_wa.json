@@ -8,7 +8,7 @@
   "source": "analyst_auto",
   "deadline": "",
   "initial_confidence": 0.95,
-  "current_confidence": 0.6,
+  "current_confidence": 0.55,
   "confidence_history": [
     {
       "date": "2026-04-12",
@@ -1094,6 +1094,11 @@
       "date": "2026-12-16",
       "value": 0.6,
       "note": "TSMC 提前揭露 1.4nm 技術細節顯示 AI 硬體需求強勁，但聯準會理事 Waller 明確表態支持鷹派點陣圖，加上市場對大型科技公司資本支出回報率的質疑升溫，加劇了估值壓力。"
+    },
+    {
+      "date": "2026-12-17",
+      "value": 0.55,
+      "note": "聯準會 12 月會議維持鷹派立場，點陣圖顯示 2027 年利率路徑上修，而市場對 AI 資本支出是否能持續支撐高估值的疑慮隨調查數據上升。"
     }
   ],
   "invalidators": [
@@ -2404,6 +2409,12 @@
     {
       "date": "2026-12-16",
       "note": "TSMC 提前揭露 1.4nm 技術細節顯示 AI 硬體需求強勁，但聯準會理事 Waller 明確表態支持鷹派點陣圖，加上市場對大型科技公司資本支出回報率的質疑升溫，加劇了估值壓力。",
+      "confidence_delta": -0.05,
+      "invalidator_triggered": false
+    },
+    {
+      "date": "2026-12-17",
+      "note": "聯準會 12 月會議維持鷹派立場，點陣圖顯示 2027 年利率路徑上修，而市場對 AI 資本支出是否能持續支撐高估值的疑慮隨調查數據上升。",
       "confidence_delta": -0.05,
       "invalidator_triggered": false
     }
