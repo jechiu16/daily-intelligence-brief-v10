@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.6,
+      "current_confidence": 0.55,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1107,6 +1107,11 @@
           "date": "2026-12-18",
           "value": 0.6,
           "note": "台積電 1.4nm 製程進展順利且客戶需求強勁，但市場分析預期 2027 年 AI 資本支出成長將由 2026 年的近 90% 放緩至約 30%。聯準會官員 Waller 持續釋出鷹派信號，強調 2027 年仍有升息空間以對抗黏性通膨。"
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0.55,
+          "note": "聯準會 12 月維持鷹派立場並暗示 2027 年將進一步升息，同時市場調查顯示超過半數基金經理人預期 AI 資本支出可能在未來半年內出現削減。"
         }
       ],
       "invalidators": [
@@ -2430,6 +2435,12 @@
           "date": "2026-12-18",
           "note": "台積電 1.4nm 製程進展順利且客戶需求強勁，但市場分析預期 2027 年 AI 資本支出成長將由 2026 年的近 90% 放緩至約 30%。聯準會官員 Waller 持續釋出鷹派信號，強調 2027 年仍有升息空間以對抗黏性通膨。",
           "confidence_delta": 0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-12-19",
+          "note": "聯準會 12 月維持鷹派立場並暗示 2027 年將進一步升息，同時市場調查顯示超過半數基金經理人預期 AI 資本支出可能在未來半年內出現削減。",
+          "confidence_delta": -0.05,
           "invalidator_triggered": false
         }
       ],
@@ -9157,5 +9168,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-12-18"
+  "last_updated": "2026-12-19"
 }
