@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.55,
+      "current_confidence": 0.5,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1112,6 +1112,11 @@
           "date": "2026-12-19",
           "value": 0.55,
           "note": "聯準會 12 月維持鷹派立場並暗示 2027 年將進一步升息，同時市場調查顯示超過半數基金經理人預期 AI 資本支出可能在未來半年內出現削減。"
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0.5,
+          "note": "TSMC 1.4nm 製程進展順利且優於預期，支撐 AI 硬體需求；然而聯準會官員 Waller 重申鷹派立場，且市場對大型科技公司資本支出回報的質疑聲浪升高，導致估值壓力持續。"
         }
       ],
       "invalidators": [
@@ -2440,6 +2445,12 @@
         {
           "date": "2026-12-19",
           "note": "聯準會 12 月維持鷹派立場並暗示 2027 年將進一步升息，同時市場調查顯示超過半數基金經理人預期 AI 資本支出可能在未來半年內出現削減。",
+          "confidence_delta": -0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-12-20",
+          "note": "TSMC 1.4nm 製程進展順利且優於預期，支撐 AI 硬體需求；然而聯準會官員 Waller 重申鷹派立場，且市場對大型科技公司資本支出回報的質疑聲浪升高，導致估值壓力持續。",
           "confidence_delta": -0.05,
           "invalidator_triggered": false
         }
@@ -9168,5 +9179,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-12-19"
+  "last_updated": "2026-12-20"
 }

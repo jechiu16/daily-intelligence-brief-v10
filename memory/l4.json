@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "entries": [
-    {
-      "date": "2026-09-24",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "風險偏好增長",
-      "claim": "今日裁決核心：外資買超與低波動支撐風險偏好，但高實質利率與油價下跌的需求面疑慮構成拉扯。Devil's Advocate 未提出具體攻擊，五個目標均以 NOTED 存記。分析師自問的油價需求放緩假說具有邏輯合理性，但當前數據（銅價 +0.16%、無 ISM/PMI 確認）無法支持立刻翻空，維持觀察並下修 INF_002 信心至 0.50。資料品質問題：cot_gold stale、cached 利率數據，需更新後再評估 INF_003/INF_005。",
-      "narrative": "今日資金流數據（外資買超 373.13、加權指數 +1.14%、日經 +1.69%）構成風險偏好增長的地基；但利率與美元站在對面：十年公債名目殖利率 4.96%、實質殖利率約 2.63%，美元指數 101.184。市場像一輛油門與煞車同時踩下的車，輪胎在柏油上留下焦痕。\n\nDevil's Advocate 未能提出具體主張，五個目標只是空包彈，無法與數據對決。真正值得裁決的是分析師自問：油價下跌是否為需求放緩的領先信號？今日 Brent -1.81%、WTI -3.12%，銅價 +0.16% 並未同步走弱，銅油背離既可用庫存調整解釋，也可用供給溢價消退解釋，單日數據無法區分。韓國出口異常信號（91.02）加重了需求擔憂，但尚未有 ISM 或 PMI 佐證。\n\n裁決結果：原始分析在「成本利多優於需求崩壞」的排序上仍可暫行，但信心應從 0.55 下修至 0.50，因為關鍵判別變數尚未到來。若下週 ISM 跌破 50 或韓國出口確認轉弱，INF_001 與 INF_002 將同時被推翻，資金流逆轉會比想像中快。"
-    },
     {
       "date": "2026-09-25",
       "type": "risk_insight",
@@ -727,11 +719,19 @@
       "regime": "風險偏好增長",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 5205e458-3dd9-41de-929a-a54cd00e4bb7)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-20",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "風險偏好增長",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: d7b139f0-6df8-464c-8fd7-7678cf526f9a)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-19",
+    "computed_at": "2026-12-20",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -759,7 +759,7 @@
       },
       "tgri": {
         "accuracy": 0.042,
-        "n": 237
+        "n": 238
       },
       "tgri_trend": {
         "accuracy": 0.246,
@@ -795,7 +795,7 @@
       },
       "semiconductor_concentration": {
         "accuracy": 0.0,
-        "n": 64
+        "n": 65
       },
       "breakeven_5y5y": {
         "accuracy": 0.0,
@@ -815,7 +815,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 240
+        "n": 242
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
