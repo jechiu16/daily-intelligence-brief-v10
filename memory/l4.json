@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "entries": [
-    {
-      "date": "2026-09-25",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "風險偏好增長",
-      "claim": "對立力量清單中五項攻擊均為空殼：僅有 target 與 severity，無 claim、無 mechanism、無 evidence_keys，無法構成可裁決的邏輯鏈，因此全部標記為 NOTED，不影響原推論。數據品質方面，brent_wti_spread 出現值與 tension_note 矛盾，us10y 與 tips_10y 為 cached 且註明缺失，分析師已在 INF_002 與 INF_003 中自行降低信心，此為正確處理。分析師自問最可能錯誤的假設——油價反彈實為需求轉弱——目前數據不足以證實：銅價 +1.03%（confirmed）跟隨風險偏好走強，BDI 3473（未引用）偏高，Caixin PMI 51.5 仍高於 50（stale），這些都不支持立即轉向需求疲弱；但 korea_export 被標記 anomaly_flagged，值得留意下週製造業數據。整體判斷",
-      "narrative": "今日盤面呈現一組張力：NFCI -0.555 的極度寬鬆與 VIX 15.67 的低波動，共同支持風險偏好增長的主 regime；但 Brent 反彈至 105.82（+2.66%）與外資在台股淨賣超 -329.65 與指數 +0.92% 的背離，分別向供給端油價與籌碼端根基丟出小石子。分析師據此建立了五條推論：風險偏好主導但受油價與實質利率壓制、油價供給驅動、利率壓制打折、外資賣超潛在補跌、波動率不對稱上行。其中利率推論（INF_003）因數據 cached 且缺失，信心僅 0.4，是整條鏈最脆弱的環節。\n\n對手方攻擊今日全數空轉：五項攻擊只有標靶，沒有箭矢，沒有 claim 與證據鍵可供對決，因此無法提出任何有效反駁，只能存記。真正的威脅藏在分析師自問裡——油價反彈是否實為需求轉弱的早期信號？以現有數據而言，銅價 +1.03% 與偏高的 BDI 都指往工業需求韌性，korea_export 的異常標記是唯一警示，需待下週製造業數據才能定罪。換言之，油價上漲目前更像供給端的故事，但這個故事的下半場劇本還沒寫完。\n\n綜合裁決：分析師結論維持成立，不需強制修正。但 brent_wti_spread 的數據矛盾與利率數據的陳舊，像兩根鬆動的支架，提醒這棟推論大樓的抗震係數依賴於未來數據更新。若下週製造業數據轉弱，自問將升級為有效攻擊；在此之前，風險偏好增長 regime 繼續站崗，但需"
-    },
     {
       "date": "2026-09-26",
       "type": "risk_insight",
@@ -727,11 +719,19 @@
       "regime": "風險偏好增長",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: d7b139f0-6df8-464c-8fd7-7678cf526f9a)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-21",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "風險偏好增長",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 3be70514-0116-4ec1-a9f4-5430ef70f994)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-20",
+    "computed_at": "2026-12-21",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -759,11 +759,11 @@
       },
       "tgri": {
         "accuracy": 0.042,
-        "n": 238
+        "n": 239
       },
       "tgri_trend": {
-        "accuracy": 0.246,
-        "n": 118
+        "accuracy": 0.244,
+        "n": 119
       },
       "adiz_intrusions": {
         "accuracy": 0.0,
@@ -783,7 +783,7 @@
       },
       "trade_policy_risk": {
         "accuracy": 0.016,
-        "n": 63
+        "n": 64
       },
       "vix": {
         "accuracy": 0.435,
@@ -815,7 +815,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 242
+        "n": 244
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
