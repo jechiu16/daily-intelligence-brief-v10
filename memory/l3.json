@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.55,
+      "current_confidence": 0.6,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1122,6 +1122,11 @@
           "date": "2026-12-21",
           "value": 0.55,
           "note": "台積電 A14 製程設計套件進展超前，顯示 AI 硬體需求依舊強勁；然而聯準會官員維持鷹派立場，且市場對大型科技公司 AI 資本支出削減的預期比例上升至 56%。"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0.6,
+          "note": "大型雲端業者（Hyperscalers）資本支出持續加速，且台積電 1.4nm 製程進展順利，顯示 AI 硬需求強勁；然而聯準會官員維持鷹派立場，且通膨數據顯示服務業價格仍具黏性，高利率環境持續對成長股估值構成壓力。"
         }
       ],
       "invalidators": [
@@ -2462,6 +2467,12 @@
         {
           "date": "2026-12-21",
           "note": "台積電 A14 製程設計套件進展超前，顯示 AI 硬體需求依舊強勁；然而聯準會官員維持鷹派立場，且市場對大型科技公司 AI 資本支出削減的預期比例上升至 56%。",
+          "confidence_delta": 0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-12-22",
+          "note": "大型雲端業者（Hyperscalers）資本支出持續加速，且台積電 1.4nm 製程進展順利，顯示 AI 硬需求強勁；然而聯準會官員維持鷹派立場，且通膨數據顯示服務業價格仍具黏性，高利率環境持續對成長股估值構成壓力。",
           "confidence_delta": 0.05,
           "invalidator_triggered": false
         }
@@ -9190,5 +9201,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-12-21"
+  "last_updated": "2026-12-22"
 }
