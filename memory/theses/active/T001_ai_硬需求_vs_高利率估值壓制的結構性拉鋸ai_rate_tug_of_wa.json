@@ -8,7 +8,7 @@
   "source": "analyst_auto",
   "deadline": "",
   "initial_confidence": 0.95,
-  "current_confidence": 0.6,
+  "current_confidence": 0.65,
   "confidence_history": [
     {
       "date": "2026-04-12",
@@ -1124,6 +1124,11 @@
       "date": "2026-12-22",
       "value": 0.6,
       "note": "大型雲端業者（Hyperscalers）資本支出持續加速，且台積電 1.4nm 製程進展順利，顯示 AI 硬需求強勁；然而聯準會官員維持鷹派立場，且通膨數據顯示服務業價格仍具黏性，高利率環境持續對成長股估值構成壓力。"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0.65,
+      "note": "台積電 1.4nm 製程進展超前且設計套件已開放客戶使用，顯示 AI 資本支出需求強勁；同時聯準會 12 月點陣圖顯示 2027 年利率路徑上修，高利率環境持續壓制成長股估值。"
     }
   ],
   "invalidators": [
@@ -2470,6 +2475,12 @@
     {
       "date": "2026-12-22",
       "note": "大型雲端業者（Hyperscalers）資本支出持續加速，且台積電 1.4nm 製程進展順利，顯示 AI 硬需求強勁；然而聯準會官員維持鷹派立場，且通膨數據顯示服務業價格仍具黏性，高利率環境持續對成長股估值構成壓力。",
+      "confidence_delta": 0.05,
+      "invalidator_triggered": false
+    },
+    {
+      "date": "2026-12-23",
+      "note": "台積電 1.4nm 製程進展超前且設計套件已開放客戶使用，顯示 AI 資本支出需求強勁；同時聯準會 12 月點陣圖顯示 2027 年利率路徑上修，高利率環境持續壓制成長股估值。",
       "confidence_delta": 0.05,
       "invalidator_triggered": false
     }
