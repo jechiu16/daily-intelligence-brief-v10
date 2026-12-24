@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "entries": [
-    {
-      "date": "2026-09-28",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "風險偏好增長",
-      "claim": "分析師的核心 LLM 格式失敗後，備援的 regime_probability（風險偏好增長 0.55）與主要市場數據一致：低波動、股市上漲、避險資產回檔。但避險需求與利率攻擊因信號矛盾或數據不足而存記；高利率與避險信號的盲區未排除，故 confidence 0.55 不宜上調。Brier score 0.2439 顯示整體校準仍有進步空間。",
-      "narrative": "今日分析師的原始推論鏈因核心 LLM 格式失敗而斷裂，只能以 quant_engine 的 regime_probability 為備援：風險偏好增長 0.55。這個備援本身有數據支撐——VIX 14.87（-5.11%）、SPX 7743.41（+0.51%）、黃金 4257.1（-1.48%）同時指向資金從避險與波動率撤出，轉向風險資產。唯一刺眼的是 Brent -5.90%，但這更偏向供給面衝擊而非需求破壞；銅價與台股的小幅回檔只是雜音，未形成趨勢。因此對風險資產、波動率與美元的攻擊被我駁回：它們的論點缺乏與當前價格行為一致的數據錨點。\n\n但避險需求與利率的攻擊值得保留。黃金下跌與日圓走強互相矛盾，顯示避險偏好尚未形成共識；而 5.18% 的長債利率配上 0.36 的正斜率曲線，既可以解讀為成長，也可能是高利率壓力的前兆。在缺乏期限溢價與信用利差數據下，我不能給出明確裁決，只能存記。\n\n最終，原始分析不應被推翻；風險偏好增長仍是今日最合理的 regime 標籤，但 confidence 0.55 不該上調，因為盲區尚未排除。分析師最該做的不是繼續辯護，而是補上 supporting_data 與 TGRI 的來源，否則這個 regime 只是數字遊戲。"
-    },
     {
       "date": "2026-09-29",
       "type": "risk_insight",
@@ -727,11 +719,19 @@
       "regime": "風險偏好增長",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: e60561a2-2041-4573-a84b-6a85f9f89cfb)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-24",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "風險偏好增長",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 228422de-b922-47ab-807f-91dc09c45a1d)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-23",
+    "computed_at": "2026-12-24",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -759,7 +759,7 @@
       },
       "tgri": {
         "accuracy": 0.041,
-        "n": 241
+        "n": 242
       },
       "tgri_trend": {
         "accuracy": 0.244,
@@ -783,7 +783,7 @@
       },
       "trade_policy_risk": {
         "accuracy": 0.015,
-        "n": 66
+        "n": 67
       },
       "vix": {
         "accuracy": 0.435,
@@ -815,7 +815,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 248
+        "n": 250
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
