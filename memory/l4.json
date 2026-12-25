@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "entries": [
-    {
-      "date": "2026-09-29",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "風險偏好增長",
-      "claim": "今日攻擊向量全部缺乏具體前提與證據，無法形成有效對抗，因此原始結論維持。但必須注意兩點：第一，INF_003 使用的利率數據皆為 cached 且標註缺失，屬於數據完整性違規，已調降其信心；第二，發現附錄中 korea_export 標記 anomaly、nikkei 下跌 1.02% 及銅金比低迷，可能反映亞洲需求疲弱，分析師未納入考量，構成盲區，需在後續盤整中追蹤。",
-      "narrative": "今日分析師從 VIX 單日跳升 8.07% 與 SPX 回調 0.77% 推論風險偏好降溫，並以 NFCI -0.555 的極度寬鬆條件限制回調深度，這個因果鏈在數據上成立。然而系統 regime 仍標記為風險偏好增長，顯示短期情緒與中期結構出現拉鋸，而非一致轉向。台股外資淨賣超 329.65 億、指數僅跌 0.28%，內資承接的假設有籌碼證據，但補跌風險的累積效應仍待觀察。\n\n攻擊方今日未提出任何可檢驗的前提，五個目標僅有標題，沒有數字或機制，宛如空轉的磨盤，無法磨碎任何推論。因此所有攻擊均以 NOTED 存記，不構成對結論的修正。唯一的實質裁決來自數據本身：INF_003 的利率數據品質低落，如同用模糊的望遠鏡測量恆星距離，得出的 5.17% 與 2.83% 不具備即時參考價值，已下調其信心。\n\n整體而言，今日結論維持，但分析師需補強兩處盲區：利率數據應等待 confirmed 再行引用；韓股出口異常與日經下跌可能暗示亞洲科技鏈的逆風，應與台股外資動向交叉驗證。市場處於情緒降溫與流動性充裕的夾縫，真正的方向選擇將由今晚美國數據決定。"
-    },
     {
       "date": "2026-09-30",
       "type": "risk_insight",
@@ -727,11 +719,19 @@
       "regime": "風險偏好增長",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 228422de-b922-47ab-807f-91dc09c45a1d)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-25",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "風險偏好增長",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 6a44dc2d-0e79-4040-a695-df72f7bab519)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-24",
+    "computed_at": "2026-12-25",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -759,11 +759,11 @@
       },
       "tgri": {
         "accuracy": 0.041,
-        "n": 242
+        "n": 243
       },
       "tgri_trend": {
-        "accuracy": 0.244,
-        "n": 119
+        "accuracy": 0.242,
+        "n": 120
       },
       "adiz_intrusions": {
         "accuracy": 0.0,
@@ -783,7 +783,7 @@
       },
       "trade_policy_risk": {
         "accuracy": 0.015,
-        "n": 67
+        "n": 68
       },
       "vix": {
         "accuracy": 0.435,
@@ -815,7 +815,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 250
+        "n": 252
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
