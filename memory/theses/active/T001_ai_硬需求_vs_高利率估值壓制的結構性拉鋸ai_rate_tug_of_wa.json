@@ -8,7 +8,7 @@
   "source": "analyst_auto",
   "deadline": "",
   "initial_confidence": 0.95,
-  "current_confidence": 0.65,
+  "current_confidence": 0.7,
   "confidence_history": [
     {
       "date": "2026-04-12",
@@ -1139,6 +1139,11 @@
       "date": "2026-12-25",
       "value": 0.65,
       "note": "TSMC 1.4nm 製程進度超前且客戶需求明確，支撐 AI 硬需求邏輯；然而美國通膨數據顯示黏性，Fed 官員維持鷹派立場，導致實質利率維持高檔，持續壓制成長股估值。"
+    },
+    {
+      "date": "2026-12-26",
+      "value": 0.7,
+      "note": "TSMC 1.4nm 製程進展順利且超前市場預期，顯示 AI 硬體需求強勁；同時美國 12 月 CPI 年增率達 3.1%，聯準會官員維持鷹派立場，高利率環境持續壓縮估值空間。"
     }
   ],
   "invalidators": [
@@ -2503,6 +2508,12 @@
     {
       "date": "2026-12-25",
       "note": "TSMC 1.4nm 製程進度超前且客戶需求明確，支撐 AI 硬需求邏輯；然而美國通膨數據顯示黏性，Fed 官員維持鷹派立場，導致實質利率維持高檔，持續壓制成長股估值。",
+      "confidence_delta": 0.05,
+      "invalidator_triggered": false
+    },
+    {
+      "date": "2026-12-26",
+      "note": "TSMC 1.4nm 製程進展順利且超前市場預期，顯示 AI 硬體需求強勁；同時美國 12 月 CPI 年增率達 3.1%，聯準會官員維持鷹派立場，高利率環境持續壓縮估值空間。",
       "confidence_delta": 0.05,
       "invalidator_triggered": false
     }
