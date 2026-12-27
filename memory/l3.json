@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.7,
+      "current_confidence": 0.65,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1147,6 +1147,11 @@
           "date": "2026-12-26",
           "value": 0.7,
           "note": "TSMC 1.4nm 製程進展順利且超前市場預期，顯示 AI 硬體需求強勁；同時美國 12 月 CPI 年增率達 3.1%，聯準會官員維持鷹派立場，高利率環境持續壓縮估值空間。"
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0.65,
+          "note": "台積電 1.4nm 製程進度超前且 AI 資本支出維持高檔，但聯準會 12 月會議釋出鷹派訊號並預計 2027 年將進一步升息，加上 12 月 CPI 年增率達 3.1%，高利率環境對估值的壓制效應持續。"
         }
       ],
       "invalidators": [
@@ -2518,6 +2523,12 @@
           "date": "2026-12-26",
           "note": "TSMC 1.4nm 製程進展順利且超前市場預期，顯示 AI 硬體需求強勁；同時美國 12 月 CPI 年增率達 3.1%，聯準會官員維持鷹派立場，高利率環境持續壓縮估值空間。",
           "confidence_delta": 0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-12-27",
+          "note": "台積電 1.4nm 製程進度超前且 AI 資本支出維持高檔，但聯準會 12 月會議釋出鷹派訊號並預計 2027 年將進一步升息，加上 12 月 CPI 年增率達 3.1%，高利率環境對估值的壓制效應持續。",
+          "confidence_delta": -0.05,
           "invalidator_triggered": false
         }
       ],
@@ -9245,5 +9256,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-12-26"
+  "last_updated": "2026-12-27"
 }
