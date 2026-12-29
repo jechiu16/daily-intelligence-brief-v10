@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "entries": [
-    {
-      "date": "2026-10-03",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "風險偏好增長",
-      "claim": "Quant fallback 的 regime 判讀有數據支持：SPX、台股、銅同步上漲，VIX 回落至 15.31，黃金與美元走弱。五項 medium 攻擊中僅利率項被存記，因 US10Y 5.24% 與布蘭特 102.7 形成滯脹雜音，但 NFCI -0.548 顯示金融條件仍寬鬆。TGRI 宣稱 25.9 未出現在關鍵證據或附錄，屬於數據缺口，且與 T002 失效條件矛盾，應補齊後再確認地緣政治結論。結論維持，不因 LLM 格式失敗而推翻；但正式報告應註明 fallback 來源與缺口。",
-      "narrative": "今天的推論鏈是備援拼圖：核心分析師未輸出可解析 JSON，quant engine 的 regime_probability 成為主樑，標記「風險偏好增長」0.55。附錄中被忽略的數據替這根樑補上釘子：SPX +0.73%、台股 +0.25%、銅 +1.50%，而 VIX 一日 -6.59% 至 15.31，黃金 -0.72%，美元指數 -0.17%。這不是震盪避險的盤面，是資金往風險資產靠攏的盤面。五項 medium 攻擊大多是空槍。風險資產、波動率、避險需求、美元四項被數據駁回；唯一存記的是利率：US10Y 5.24%、10Y-2Y 0.45% 與布蘭特 102.7 構成遠方雷聲，但 NFCI -0.548 與 VIX 15.31 說明金融條件尚未收緊，雷聲還不是雨。TGRI 25.9 未見於任何已引用數據，這塊拼圖目前是缺口，不能拿來強化地緣結論。因此原始 fallback 結論維持，但在利率與地緣兩處劃上標記：若 US10Y 持續站上 5.2% 且 TGRI 無法補齊，0.55 的 regime 信心應再下修。比喻：quant 給出的羅盤指向北，風向也顯示北風，但海圖上有一塊未探測的礁區，船可以繼續走，卻必須減速。"
-    },
     {
       "date": "2026-10-04",
       "type": "risk_insight",
@@ -727,11 +719,19 @@
       "regime": "風險偏好增長",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: fe9cca50-326e-4c35-a3a6-216c6764ba89)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-29",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "風險偏好增長",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 1febe785-40c0-477a-b879-73e00e15f229)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-28",
+    "computed_at": "2026-12-29",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -758,8 +758,8 @@
         "n": 50
       },
       "tgri": {
-        "accuracy": 0.041,
-        "n": 246
+        "accuracy": 0.04,
+        "n": 247
       },
       "tgri_trend": {
         "accuracy": 0.24,
@@ -783,7 +783,7 @@
       },
       "trade_policy_risk": {
         "accuracy": 0.014,
-        "n": 71
+        "n": 72
       },
       "vix": {
         "accuracy": 0.435,
@@ -815,7 +815,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 258
+        "n": 260
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,

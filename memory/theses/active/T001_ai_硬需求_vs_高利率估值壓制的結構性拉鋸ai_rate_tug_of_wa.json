@@ -8,7 +8,7 @@
   "source": "analyst_auto",
   "deadline": "",
   "initial_confidence": 0.95,
-  "current_confidence": 0.7,
+  "current_confidence": 0.75,
   "confidence_history": [
     {
       "date": "2026-04-12",
@@ -1154,6 +1154,11 @@
       "date": "2026-12-28",
       "value": 0.7,
       "note": "台積電 A14 製程進度超前市場預期，但聯準會 12 月升息並釋出鷹派點陣圖，加上 TIPS 殖利率維持高檔，強化了高利率對估值的壓制力。"
+    },
+    {
+      "date": "2026-12-29",
+      "value": 0.75,
+      "note": "台積電於 IEDM 2026 公布 1.4nm 製程細節並維持 2028 年量產目標，且試產計畫進度超前；同時聯準會 12 月會議維持鷹派，市場預期 2027 年仍有升息空間，高利率環境持續壓制估值。"
     }
   ],
   "invalidators": [
@@ -2536,6 +2541,12 @@
     {
       "date": "2026-12-28",
       "note": "台積電 A14 製程進度超前市場預期，但聯準會 12 月升息並釋出鷹派點陣圖，加上 TIPS 殖利率維持高檔，強化了高利率對估值的壓制力。",
+      "confidence_delta": 0.05,
+      "invalidator_triggered": false
+    },
+    {
+      "date": "2026-12-29",
+      "note": "台積電於 IEDM 2026 公布 1.4nm 製程細節並維持 2028 年量產目標，且試產計畫進度超前；同時聯準會 12 月會議維持鷹派，市場預期 2027 年仍有升息空間，高利率環境持續壓制估值。",
       "confidence_delta": 0.05,
       "invalidator_triggered": false
     }
