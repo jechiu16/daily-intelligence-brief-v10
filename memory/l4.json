@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "entries": [
-    {
-      "date": "2026-10-04",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "風險偏好增長",
-      "claim": "今日 Devil's Advocate 攻擊全數為空包彈：僅有目標標籤而無具體論點與證據，無法進行實質裁決，故五項攻擊皆存記（NOTED）。分析師的六項推論中，INF_001（風險偏好增長）獲得 VIX 15.31、SPX +0.73%、NFCI -0.548 的有力支持；INF_003 的 Brent-WTI 價差擴大（11.14 美元）亦被油價數據證實。系統 regime 為「風險偏好增長」但信心僅 0.5 且日數 1，顯示此判斷尚屬初期。分析師自問的核心通膨反彈風險是當前最大變數：若下週 CPI 顯示核心通膨回升，實質利率將進一步走高，可能戳破風險偏好。此風險未被任何攻擊具體化，但需列入後續監控。",
-      "narrative": "今日數據呈現一幅風險偏好增長的圖像：VIX 降至 15.31（-6.59%），SPX 上漲 0.73% 至 7722.72，加上 NFCI -0.548 的寬鬆流動性，支持分析師對股市走強的判斷。然而，10 年期實質利率 2.88% 與名目利率 5.24% 構成高資金成本，如同在派對門口站了一位收費員，限制了狂歡的烈度。黃金下跌 0.95% 至 4162.30，美元指數微跌至 101.93，避險需求確實退潮，但高實質利率也壓制金價，此處因果重疊，分析師已捕捉。油市方面，WTI 大跌 1.9% 至 91.11，Brent 僅小跌 0.06% 至 102.25，價差擴至 11.14 美元，中東地緣溢價的結構性存在獲得數據支持。\n\nDevil's Advocate 今日僅提出五個模糊目標（風險資產、波動率、避險需求、利率、美元），未附具體論點與證據，形同空包彈。我無法對沒有前提的攻擊進行數據對決，故全數存記（NOTED），留待後續補強。分析師自問的核心通膨反彈風險是真正的威脅：若下週 CPI 顯示核心通膨回升，聯準會十二月升息預期將升溫，實質利率進一步走高，可能戳破風險偏好。目前 regime 停留在「風險偏好增長」但信心僅 0.5，且日數只有 1，這就像剛點燃的火苗，數據支持其存在，但尚未證明它能抵擋逆風。"
-    },
     {
       "date": "2026-10-05",
       "type": "sustained_attack",
@@ -727,11 +719,19 @@
       "regime": "風險偏好增長",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 1febe785-40c0-477a-b879-73e00e15f229)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-30",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "風險偏好增長",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: e12104f6-0327-4af5-b092-18f30774ef71)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-29",
+    "computed_at": "2026-12-30",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -759,11 +759,11 @@
       },
       "tgri": {
         "accuracy": 0.04,
-        "n": 247
+        "n": 248
       },
       "tgri_trend": {
-        "accuracy": 0.24,
-        "n": 121
+        "accuracy": 0.238,
+        "n": 122
       },
       "adiz_intrusions": {
         "accuracy": 0.0,
@@ -783,7 +783,7 @@
       },
       "trade_policy_risk": {
         "accuracy": 0.014,
-        "n": 72
+        "n": 73
       },
       "vix": {
         "accuracy": 0.435,
@@ -815,7 +815,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 260
+        "n": 262
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
