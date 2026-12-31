@@ -11,7 +11,7 @@
       "source": "analyst_auto",
       "deadline": "",
       "initial_confidence": 0.95,
-      "current_confidence": 0.8,
+      "current_confidence": 0.75,
       "confidence_history": [
         {
           "date": "2026-04-12",
@@ -1167,6 +1167,11 @@
           "date": "2026-12-30",
           "value": 0.8,
           "note": "台積電 1.4nm 製程進展超前且 AI 資本支出持續強勁，但聯準會 12 月釋出鷹派升息路徑，且 10 年期 TIPS 實質利率維持高檔，持續壓制成長股估值。"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 0.75,
+          "note": "TSMC 1.4nm 製程進展順利且優於預期，支撐 AI 硬需求邏輯；然而聯準會 12 月會議紀要偏鷹，加上 10 年期 TIPS 殖利率升至約 2.9%，加劇了高利率對估值的壓制力道。"
         }
       ],
       "invalidators": [
@@ -2562,6 +2567,12 @@
           "date": "2026-12-30",
           "note": "台積電 1.4nm 製程進展超前且 AI 資本支出持續強勁，但聯準會 12 月釋出鷹派升息路徑，且 10 年期 TIPS 實質利率維持高檔，持續壓制成長股估值。",
           "confidence_delta": 0.05,
+          "invalidator_triggered": false
+        },
+        {
+          "date": "2026-12-31",
+          "note": "TSMC 1.4nm 製程進展順利且優於預期，支撐 AI 硬需求邏輯；然而聯準會 12 月會議紀要偏鷹，加上 10 年期 TIPS 殖利率升至約 2.9%，加劇了高利率對估值的壓制力道。",
+          "confidence_delta": -0.05,
           "invalidator_triggered": false
         }
       ],
@@ -9289,5 +9300,5 @@
     }
   ],
   "thesis_count": 114,
-  "last_updated": "2026-12-30"
+  "last_updated": "2026-12-31"
 }

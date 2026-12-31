@@ -1,30 +1,6 @@
 {
   "predictions": [
     {
-      "date": "2026-11-14",
-      "asset": "spx",
-      "direction": "neutral",
-      "confidence": 0.45,
-      "regime": "風險偏好增長",
-      "supporting_inferences": [
-        "INF_FALLBACK_001"
-      ],
-      "actual_return": -0.004,
-      "result": "correct"
-    },
-    {
-      "date": "2026-11-14",
-      "asset": "gold",
-      "direction": "neutral",
-      "confidence": 0.4,
-      "regime": "風險偏好增長",
-      "supporting_inferences": [
-        "INF_FALLBACK_001"
-      ],
-      "actual_return": 0.0003,
-      "result": "correct"
-    },
-    {
       "date": "2026-11-15",
       "asset": "spx",
       "direction": "neutral",
@@ -1065,8 +1041,8 @@
       "supporting_inferences": [
         "INF_FALLBACK_001"
       ],
-      "actual_return": null,
-      "result": null
+      "actual_return": -0.0084,
+      "result": "wrong"
     },
     {
       "date": "2026-12-30",
@@ -1079,8 +1055,32 @@
       ],
       "actual_return": null,
       "result": null
+    },
+    {
+      "date": "2026-12-31",
+      "asset": "spx",
+      "direction": "neutral",
+      "confidence": 0.45,
+      "regime": "風險偏好增長",
+      "supporting_inferences": [
+        "INF_FALLBACK_001"
+      ],
+      "actual_return": null,
+      "result": null
+    },
+    {
+      "date": "2026-12-31",
+      "asset": "gold",
+      "direction": "neutral",
+      "confidence": 0.4,
+      "regime": "風險偏好增長",
+      "supporting_inferences": [
+        "INF_FALLBACK_001"
+      ],
+      "actual_return": null,
+      "result": null
     }
   ],
-  "brier_score": 0.2401,
-  "last_updated": "2026-12-30T03:18:46.628309+00:00"
+  "brier_score": 0.2377,
+  "last_updated": "2026-12-31T03:28:04.987849+00:00"
 }

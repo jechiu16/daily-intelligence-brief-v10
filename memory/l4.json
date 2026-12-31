@@ -1,16 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "entries": [
-    {
-      "date": "2026-10-05",
-      "type": "sustained_attack",
-      "source_id": "DA_005",
-      "regime": "風險偏好增長",
-      "claim": "INF_002 把尚未出現的美元下跌當成既成事實，錯了半拍。",
-      "narrative": "INF_002 把尚未出現的美元下跌當成既成事實，錯了半拍。",
-      "data_reference": "dxy +0.05%、usdjpy -0.30%、usdtwd -0.36%"
-    },
     {
       "date": "2026-10-05",
       "type": "risk_insight",
@@ -727,11 +718,19 @@
       "regime": "風險偏好增長",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: e12104f6-0327-4af5-b092-18f30774ef71)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2026-12-31",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "風險偏好增長",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 1440b9c5-2986-43e1-b42d-051cd35e647d)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-30",
+    "computed_at": "2026-12-31",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -759,7 +758,7 @@
       },
       "tgri": {
         "accuracy": 0.04,
-        "n": 248
+        "n": 249
       },
       "tgri_trend": {
         "accuracy": 0.238,
@@ -783,7 +782,7 @@
       },
       "trade_policy_risk": {
         "accuracy": 0.014,
-        "n": 73
+        "n": 74
       },
       "vix": {
         "accuracy": 0.435,
@@ -815,7 +814,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 262
+        "n": 264
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
