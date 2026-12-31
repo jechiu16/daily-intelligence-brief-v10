@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "sources": {
     "gold": {
-      "status": "ok",
-      "source": "COMEX_GC"
+      "status": "stale",
+      "source": "cache"
     },
     "spx": {
       "status": "ok",
@@ -22,12 +22,12 @@
       "source": "yfinance"
     },
     "brent": {
-      "status": "ok",
-      "source": "yfinance"
+      "status": "stale",
+      "source": "cache"
     },
     "wti": {
-      "status": "ok",
-      "source": "yfinance"
+      "status": "stale",
+      "source": "cache"
     },
     "usdjpy": {
       "status": "ok",
@@ -66,12 +66,12 @@
       "source": "FRED"
     },
     "nfci": {
-      "status": "stale",
+      "status": "cached",
       "source": "FRED"
     },
     "copper": {
-      "status": "ok",
-      "source": "yfinance"
+      "status": "stale",
+      "source": "cache"
     },
     "tw_foreign_net": {
       "status": "ok",
@@ -82,7 +82,7 @@
       "source": "cache"
     },
     "cot_gold": {
-      "status": "stale",
+      "status": "cached",
       "source": "CFTC"
     },
     "korea_export": {
@@ -102,5 +102,5 @@
       "source": "yfinance_TWII_proxy"
     }
   },
-  "coverage_score": 0.74
+  "coverage_score": 0.67
 }
