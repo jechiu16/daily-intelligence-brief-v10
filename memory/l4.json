@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "entries": [
-    {
-      "date": "2026-10-05",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "風險偏好增長",
-      "claim": "今日五個對立力量中，風險資產與波動率攻擊被同步走揚的股市、銅價及極度寬鬆的金融條件駁回；美元攻擊成立，修正 INF_002 信心至 0.35。避險需求與利率攻擊因 COT 無歷史分位、利率數據為 cached，保留為 NOTED。整體結論可維持，但需警惕實質利率 2.88 逼近 3.0% 門檻及 NFP 數據缺失。",
-      "narrative": "今日的因果鏈是：NFCI -0.548、VIX 15.31（-6.59%）與 SPX +0.73% 共同給出風險偏好仍主導的訊號，但 10 年實質利率 2.88% 接近 3% 反證門檻，讓多頭不至於無邊界。DA_001 與 DA_002 針對風險資產和波動率的攻擊，被同步走強的銅價（+1.95%）與日股（+2.35%）駁回；低波動本身不是反轉理由。\nDA_005 對美元的攻擊成立：DXY 101.985 +0.05% 並未走弱，證明 INF_002 宣稱『升息預期急降削弱美元』缺乏今日數據支持，因此把該推論信心從 0.40 下調至 0.35。DA_003 避險需求與 DA_004 利率攻擊則因 COT 黃金部位無歷史分位、利率數據為 cached 而存記，不構成推翻。\n整體而言，今日結論可維持，但核心風險是利率數據品質差與非農數據缺失；若下週實質利率確認升破 3.0%，風險偏好增長的根基才會鬆動。"
-    },
     {
       "date": "2026-10-06",
       "type": "risk_insight",
@@ -726,11 +718,19 @@
       "regime": "風險偏好增長",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 1440b9c5-2986-43e1-b42d-051cd35e647d)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2027-01-01",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "風險偏好增長",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 0669da3e-21fe-4f0e-96a0-c1d4fbb89dcc)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2026-12-31",
+    "computed_at": "2027-01-01",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -758,7 +758,7 @@
       },
       "tgri": {
         "accuracy": 0.04,
-        "n": 249
+        "n": 250
       },
       "tgri_trend": {
         "accuracy": 0.238,
@@ -794,7 +794,7 @@
       },
       "semiconductor_concentration": {
         "accuracy": 0.0,
-        "n": 65
+        "n": 66
       },
       "breakeven_5y5y": {
         "accuracy": 0.0,
@@ -814,7 +814,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 264
+        "n": 266
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
