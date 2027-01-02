@@ -1,15 +1,7 @@
 {
   "description": "L4 Knowledge Base",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "entries": [
-    {
-      "date": "2026-10-06",
-      "type": "risk_insight",
-      "source_id": "risk_officer",
-      "regime": "風險偏好增長",
-      "claim": "五項攻擊中，無一有當下數據足以推翻風險偏好增長 regime；但針對風險資產與利率的條件性攻擊成立為 NOTED，因 US10Y 5.28、TIPS 2.92 的高實質利率是明確的逆風，且外資買超 718.97 的成因無法從現有數據區分被動或主動。波動率與避險需求的攻擊被 VIX 15.52、黃金 0.0%、DXY 0.0% 的數據直接駁回。另注意 brent_wti_spread 的 tension_note 與數值矛盾，但 INF_004 引用數值 11.05 本身無誤，不構成事實錯誤。未引用數據中 copper 6.661 持平、korea_export 異常標記，但未改變裁決。",
-      "narrative": "今日的因果鏈始於兩組數據：外資淨買超 718.97 與金融條件 NFCI -0.548，構成風險偏好增長的資金面基礎；同時 US10Y 5.28%、TIPS 2.92% 顯示高實質利率仍在高位。分析師因此把 VIX 15.52 的低波動解讀為非全面狂熱，並將台幣強勢與 Brent-WTI 價差納入結構判斷。\nDevil's Advocate 試圖從五個面向拆解這個架構，但只有兩種站得住腳：風險資產與利率的攻擊都依賴尚未公佈的 CPI 與被動資金調節假設，屬於條件性風險而非當下事實；波動率與避險需求的攻擊被 VIX 15.52、黃金 0.0% 變動、DXY 0.0% 變動直接駁回；美元攻擊同樣缺少方向性數據。\n總結：原始結論維持，但風險資產與利率的判斷應下調 0.05 的置信度。這不是全面狂熱，而是一個高利率天花板下的資金派對——音樂還沒停，但下一首曲子可能是 CPI。"
-    },
     {
       "date": "2026-10-07",
       "type": "risk_insight",
@@ -726,11 +718,19 @@
       "regime": "風險偏好增長",
       "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 0669da3e-21fe-4f0e-96a0-c1d4fbb89dcc)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
       "narrative": ""
+    },
+    {
+      "date": "2027-01-02",
+      "type": "risk_insight",
+      "source_id": "risk_officer",
+      "regime": "風險偏好增長",
+      "claim": "裁決失敗：api_error: DeepSeek HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 43dad8ac-1e7f-4afd-822e-ffc7561fd88f)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}}",
+      "narrative": ""
     }
   ],
   "entry_count": 90,
   "inference_accuracy_stats": {
-    "computed_at": "2027-01-01",
+    "computed_at": "2027-01-02",
     "by_asset": {
       "gold": {
         "accuracy": 0.412,
@@ -758,7 +758,7 @@
       },
       "tgri": {
         "accuracy": 0.04,
-        "n": 250
+        "n": 251
       },
       "tgri_trend": {
         "accuracy": 0.238,
@@ -766,7 +766,7 @@
       },
       "adiz_intrusions": {
         "accuracy": 0.0,
-        "n": 91
+        "n": 92
       },
       "brent": {
         "accuracy": 0.318,
@@ -814,7 +814,7 @@
       },
       "general": {
         "accuracy": 0.0,
-        "n": 266
+        "n": 268
       },
       "yield_curve_10y2y": {
         "accuracy": 0.0,
@@ -851,6 +851,6 @@
     "da_total_attacks": 0,
     "da_sustained_attacks": 0,
     "da_sustained_rate": null,
-    "premortem_scenario_count": 145
+    "premortem_scenario_count": 150
   }
 }
